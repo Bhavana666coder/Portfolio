@@ -206,6 +206,8 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
           <li>Built a distributed ETL pipeline that turns 9 Brazilian e-commerce CSV datasets (about 1.5M rows) into raw, cleaned and curated data layers.</li>
           <li>Stored the processed datasets as Parquet on HDFS for downstream analytics and machine learning.</li>
         </ul>
+        <p><strong>Baseline complete, enhancements underway.</strong> Processed 1,550,922 records. Added schema validation, immutable snapshots, quality evidence binding and resumable staging. Verified SHA-256 checksums locally for 18 staged files (126 MB). Automated ingestion checks passed across 686 executions.</p>
+        <p><strong>Planned.</strong> Finish remote checksum verification and atomic publication. Add Iceberg tables, Silver and Gold transformations, dimensional modeling, incremental ingestion, Airflow orchestration and monitoring.</p>
       </div>
     </article>
 
@@ -226,6 +228,8 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
           <div role="listitem"><span class="v">0.037</span><span class="k">Best PR-AUC, Linear SVM, against a 0.024 baseline</span></div>
           <div role="listitem"><span class="v">57.67%</span><span class="k">Highest recall, Linear SVM</span></div>
         </div>
+        <p><strong>Baseline complete.</strong> Logistic Regression achieved the best ROC-AUC (0.584). Linear SVM achieved the best PR-AUC (0.037 against a 0.024 baseline).</p>
+        <p><strong>Planned.</strong> Add RFM and delivery features, use leakage-safe temporal validation, test gradient boosting, measure lift and explain predictions.</p>
       </div>
     </article>
 
@@ -240,6 +244,8 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
           <li>Built a streaming pipeline that replays historical order events through Kafka and processes them with Spark Structured Streaming.</li>
           <li>Implemented raw-event ingestion and windowed order and revenue aggregates, with Parquet output and checkpoint-based recovery on HDFS.</li>
         </ul>
+        <p><strong>Baseline complete.</strong> The pipeline replays historical orders and saves checkpoints in HDFS.</p>
+        <p><strong>Planned.</strong> Benchmark throughput and latency, add watermarking, idempotent writes and dead-letter handling, and test recovery.</p>
       </div>
     </article>
 
@@ -258,6 +264,7 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
           <div role="listitem"><span class="v">2.05 s &rarr; 1.12 s</span><span class="k">Partition-pruning query</span></div>
           <div role="listitem"><span class="v">4.54 s &rarr; 0.80 s</span><span class="k">Small-file read time</span></div>
         </div>
+        <p><strong>Completed.</strong> Ran 225 benchmarks covering query tuning, skew, storage formats, partition pruning and small files. On a synthetic workload, salting reduced the largest skewed partition by 86.20% without improving runtime.</p>
       </div>
     </article>
 
@@ -278,6 +285,22 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
           <div role="listitem"><span class="v">0.76% vs 1.36%</span><span class="k">NDCG@10, ALS vs popularity</span></div>
           <div role="listitem"><span class="v">5.72% vs 0.54%</span><span class="k">Catalog coverage, ALS vs popularity</span></div>
         </div>
+        <p><strong>Baseline complete.</strong> Evaluated the trade-off between ranking accuracy and catalog coverage.</p>
+        <p><strong>Planned.</strong> Add hybrid ranking, a cold-start fallback and time-based evaluation. Deploy the API and run load tests.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-meta">
+        <span class="n">Project 6</span>
+        <h3>Natural Language Product Search</h3>
+        <strong>Planned</strong>
+        <ul class="stack"><li>Generative AI</li><li>LLMs</li><li>SQL</li><li>API development</li></ul>
+      </div>
+      <div class="p-body">
+        <p>Build a simple interface where shoppers can describe products in everyday language. Translate requests into validated filters or SQL and evaluate the results against a set of test queries.</p>
+        
+        
       </div>
     </article>
   </section>
@@ -305,7 +328,8 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
         <div class="entry">
           <h3>PES University</h3>
           <span class="when">2024 &ndash; 2028</span>
-          <p>B.Tech in Computer Science and Information Technology. Coursework: Data Structures and Algorithms, Machine Learning, Data Analysis, Big Data Analytics (in progress), Database Management Systems (in progress).</p>
+          <p>B.Tech in Computer Science and Information Technology. Coursework: Data Structures and Algorithms, Machine Learning, Data Analysis, Big Data Analytics, Database Management Systems.</p>
+          <p><strong>Ongoing coursework</strong> &middot; Generative AI, Database Technologies and Cloud Computing.</p>
         </div>
       </div>
     </div>
@@ -343,7 +367,7 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
       </div>
       <div class="entry">
         <h3>Outside work</h3>
-        <p>Swimming, movies, series and dramas, and music. I also like trying new technologies on personal projects.</p>
+        <p>Swimming, travelling, movies, series and dramas, and music. I also like trying new technologies on personal projects.</p>
       </div>
     </div>
   </section>
@@ -385,3 +409,6 @@ footer { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 </script>
 
 </body></html>
+
+`
+
